@@ -53,6 +53,7 @@ body {
 
 /* ── HOME HEADER ── */
 .home-header {
+  margin: 0;
   position: relative;
   height: 230px;
   overflow: hidden;
@@ -391,6 +392,16 @@ body {
   .home-body, .calc-body { min-height: 500px; }
 }
 </style>
+<meta name="description" content="Tree and stand calculators, timber volume estimates, and forest sampling tools from Northeast Forests.">
+<link rel="icon" href="/favicon.ico">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<meta property="og:title" content="BARK — Bick&#x27;s App for Resource Know-How">
+<meta property="og:description" content="Tree and stand calculators, timber volume estimates, and forest sampling tools from Northeast Forests.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://bicksapp.com/">
+<meta property="og:image" content="https://bicksapp.com/share-card.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://bicksapp.com/share-card.jpg">
 </head>
 <body>
 <div id="app">
@@ -399,8 +410,8 @@ body {
      HOME
 ═══════════════════════════════════════════ -->
 <div class="view active" id="v-home">
-  <div class="home-header">
-    <svg viewBox="0 0 430 230" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice">
+  <h1 class="home-header" aria-label="BARK — Bick's App for Resource Know-How">
+    <svg aria-hidden="true" viewBox="0 0 430 230" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice">
       <rect width="430" height="230" fill="#0d1a0b"/>
       <!-- Sky glow -->
       <ellipse cx="215" cy="60" rx="160" ry="80" fill="#1a2e14" opacity="0.6"/>
@@ -458,7 +469,7 @@ body {
       <!-- Top vignette -->
       <rect x="0" y="0" width="430" height="25" fill="#0d1a0b" opacity="0.4"/>
     </svg>
-  </div>
+  </h1>
 
   <div class="home-body">
     <div class="cat-label">Tree calculators</div>
